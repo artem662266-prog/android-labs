@@ -1,0 +1,10 @@
+.idea/
+.gradle/
+.kotlin/
+build/
+local.properties
+*.iml
+*.apk
+*.zip
+/Lab1.png
+/Lab2.png
